@@ -9,6 +9,7 @@ https://collegedunia.com/exams/nata/admission-criteria
 https://www.jnafau.ac.in/courses/bachelor-of-architecture/
 1. Collegedunia - [Admission and application process](https://collegedunia.com/university/25358-jawaharlal-nehru-architecture-and-fine-arts-university-jnafau-hyderabad/admission#a2)
 2. [TS B.Arch. 2022 Admissions](https://barchadm.tsche.ac.in/) & [Admission Instructions](https://barchadm.tsche.ac.in/pdf/INSTRUCTIONS%20TO%20THE%20CANDIDATES.pdf?p=123)
+3. [Affiliated colleges](https://collegedunia.com/university/25358-jawaharlal-nehru-architecture-and-fine-arts-university-jnafau-hyderabad/affiliated-colleges)
 
 Reference - [link](https://www.jnafau.ac.in/admission-criteria-2/)
 <html>
