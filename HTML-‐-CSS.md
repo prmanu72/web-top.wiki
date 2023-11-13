@@ -5,6 +5,7 @@ Reference - https://supersimple.dev/html
 # Basics
 Exercises and solutions https://github.com/SuperSimpleDev/html-css-course-2022/tree/main/1-exercise-solutions
 
+## Buttons
 hover
 
 active
@@ -56,3 +57,9 @@ box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
 
 * By default all elements are aligned based on text, since browsers in beginning were text-based
 ![image](https://github.com/prmanu72/web-top/assets/94923421/aa84112b-1e46-4acf-ba73-fbcc383944a6)
+
+
+## Text
+1. HTML Entity codes for special characters. For example, &#183; code for middle dot
+
+
