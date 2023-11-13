@@ -33,7 +33,16 @@ opacity: 0.65; /* value 0(transparent) to 1(opaque)*/
 ```
 transition 
 `transition: property time;`
+
+0.15s is ideal transition time
 ```html
 transition: opacity 0.15s;
 transition: background-color 1s, color 1s;
+```
+
+Shadows - `box-shadow: horizontal-position(px) vertical-position(px) blur(px) color`
+
+rgba(0,0,0,0.15) - rgb with opacity(4th value)
+```html
+box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
 ```
