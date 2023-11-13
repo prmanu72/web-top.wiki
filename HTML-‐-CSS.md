@@ -46,3 +46,11 @@ rgba(0,0,0,0.15) - rgb with opacity(4th value)
 ```html
 box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
 ```
+
+### CSS Box model
+1. Margin
+2. Border
+3. Padding
+
+* By default all elements are aligned based on text, since browsers in beginning were text-based
+![image](https://github.com/prmanu72/web-top/assets/94923421/aa84112b-1e46-4acf-ba73-fbcc383944a6)
