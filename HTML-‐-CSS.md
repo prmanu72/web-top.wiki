@@ -61,5 +61,14 @@ box-shadow: 5px 5px 10px rgba(0,0,0,0.15);
 
 ## Text
 1. HTML Entity codes for special characters. For example, &#183; code for middle dot
-
-
+2. CSS Specificity - class name selector > element name selector
+```html
+/* class name selector*/
+.video-editor{ 
+  font-size: 20px;
+}
+/* element name selector*/
+p{    
+ font-size: 15px;
+}
+```
